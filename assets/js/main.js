@@ -19,8 +19,8 @@
 /* Widget de chat flotante (CRMWA Crece). Se carga en reposo, después de
    que la página terminó, para no competir con el contenido principal. */
 (function () {
-  var SRC = "https://crmwa.crecesportclub.com/webchat/widget.js";
-  var API = "https://crmwa.crecesportclub.com";
+  var SRC = "https://crm.crecesportclub.com/webchat/widget.js";
+  var API = "https://crm.crecesportclub.com";
 
   function inject() {
     if (document.getElementById("crece-webchat-widget")) return;
